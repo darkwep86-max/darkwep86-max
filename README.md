@@ -1,4 +1,4 @@
-# Hi, I'm [ Nour ] 👋
+# Hi, I'm Nour  👋
 
 **Full-Stack Developer** | Building fast, scalable web applications with **React**, **Node.js**, and **PostgreSQL**.
 
@@ -33,4 +33,4 @@ Full-Stack Developer focused on delivering responsive, intuitive frontend experi
 ---
 
 ## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=darkwep86-max&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=darkwep86-max&show_icons=true&theme=tokyonight)
