@@ -22,7 +22,7 @@ Full-Stack Developer focused on delivering responsive, intuitive frontend experi
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **TaskFlow — Team & Task Management Platform** | Kanban-style project management web app featuring role-based access, real-time updates, and multi-criteria task filtering. | React, Node.js, Express, PostgreSQL | [Code](https://github.com/darkwep86/taskflow) • [Live Demo](https://taskflow-demo.example.com) |
-| **ShopCore — Full-Stack E-Commerce App** | Online storefront with shopping cart, inventory management, admin dashboard, and authenticated order APIs. | React, Node.js, PostgreSQL, REST API | [Code](https://github.com/YOUR_USERNAME/shopcore) • [Live Demo](https://shopcore-demo.example.com) |
+| **ShopCore — Full-Stack E-Commerce App** | Online storefront with shopping cart, inventory management, admin dashboard, and authenticated order APIs. | React, Node.js, PostgreSQL, REST API | [Code](https://github.com/darkwep86-max/shopcore) • [Live Demo](https://shopcore-demo.example.com) |
 
 ## Experience & Education
 - **Full-Stack Developer** — [Company Name / Freelance] *(Year – Present)*
@@ -33,4 +33,4 @@ Full-Stack Developer focused on delivering responsive, intuitive frontend experi
 ---
 
 ## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=darkwep86-max&show_icons=true&theme=default)
